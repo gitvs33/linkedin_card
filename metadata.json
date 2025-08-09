@@ -1,0 +1,6 @@
+{
+  "name": "LinkedIn Card Generator",
+  "description": "A tool to create visually appealing LinkedIn cards with AI-powered content generation. Input a title and description, upload an image, and generate a professional post and card instantly.",
+  "requestFramePermissions": [],
+  "prompt": ""
+}
